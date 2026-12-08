@@ -25,6 +25,7 @@ Standalone reads that sit alongside the day-by-day sessions.
 | Article | Read online | Notebook | What it covers |
 |---|---|---|---|
 | Organising Project Workspaces | [Read](https://dasunpubudumal.github.io/nvim-essentials/articles/organising-project-workspaces/) | [`articles/organising-project-workspaces/organising-project-workspaces.ipynb`](articles/organising-project-workspaces/organising-project-workspaces.ipynb) | Keeping an editor, a terminal and an agent harness per project: `tmux` vs Kitty sessions, my Kitty kitten setup, and Ghostty |
+| Configuring Kitty | [Read](https://dasunpubudumal.github.io/nvim-essentials/articles/configuring-kitty/) | [`articles/configuring-kitty/configuring-kitty.ipynb`](articles/configuring-kitty/configuring-kitty.ipynb) | My Kitty config built from an empty file: fonts, theme, tab bar, layouts, sessions, and the scripts and kittens behind the project sessions |
 
 ## File structure
 
@@ -40,6 +41,9 @@ nvim-essentials/
 │   └── site/               # Sessions page template and the shared Neovim theme (CSS)
 ├── assets/                 # Favicons for the published site
 ├── articles/
+│   ├── configuring-kitty/
+│   │   ├── configuring-kitty.ipynb   # A standalone article
+│   │   └── assets/         # Images used by the article
 │   └── organising-project-workspaces/
 │       ├── organising-project-workspaces.ipynb   # A standalone article
 │       └── assets/         # Images used by the article
